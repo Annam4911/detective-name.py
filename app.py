@@ -57,7 +57,6 @@ if stage == 0:
     identify the contradictions, and uncover
     the truth behind CASE FILE 027.
 
-    This is a fictional detective challenge.
     """)
 
     if st.button("ACCEPT CASE"):
